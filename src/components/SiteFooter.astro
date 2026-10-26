@@ -1,4 +1,5 @@
 ---
+import FamilySites from './FamilySites.astro'
 import { getOfficialHomeUrl, getOfficialUrl, site } from '../data/site'
 
 const footerSocialLinks = site.socialLinks.filter((link) => link.showInFooter)
@@ -62,6 +63,7 @@ const officialHomeUrl = getOfficialHomeUrl()
       <div>
         <a href={getOfficialUrl(site.links.policyPaths.privacy)}>개인정보처리방침</a>
         <a href={getOfficialUrl(site.links.policyPaths.terms)}>이용약관</a>
+        <FamilySites />
       </div>
     </div>
   </div>
@@ -243,6 +245,7 @@ const officialHomeUrl = getOfficialHomeUrl()
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
+    align-items: center;
   }
 
   .blog-footer-meta a {
