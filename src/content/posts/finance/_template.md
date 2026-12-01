@@ -3,7 +3,6 @@ title: "YYYY년 SSAFYnity 회비 사용 내역"
 description: "YYYY년 SSAFYnity 동문회비 수입과 지출 내역을 공개합니다."
 pubDate: 2026-01-01
 category: finance
-draft: true
 tags:
   - 회비
   - "YYYY"

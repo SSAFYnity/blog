@@ -17,7 +17,6 @@ const posts = defineCollection({
           operatorId: z.string().regex(/^operator-\d{3}$/),
         })
         .optional(),
-      draft: z.boolean().default(false),
       tags: z.array(z.string()).default([]),
       seriesMeta: z
         .object({
