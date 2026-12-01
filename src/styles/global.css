@@ -6319,8 +6319,10 @@ body {
 
 .post-reading-page .post-description {
   max-width: 60ch;
+  margin-inline: auto;
   font-size: 16px;
   line-height: 1.75;
+  text-wrap: balance;
 }
 
 .post-reading-page .post-detail-main {
