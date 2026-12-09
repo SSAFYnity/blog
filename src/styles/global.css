@@ -2820,11 +2820,6 @@ a.badge--series-card:focus-visible {
   text-align: center;
 }
 
-.post-detail-main.is-journal .prose img {
-  margin-left: auto;
-  margin-right: auto;
-}
-
 .site-footer {
   border-top: 1px solid var(--color-border);
   background: var(--color-surface);
@@ -5144,6 +5139,8 @@ body {
 }
 
 .prose img {
+  display: block;
+  margin-inline: auto;
   border-radius: 24px;
   border: 1px solid rgba(226, 232, 240, 0.9);
   box-shadow: 0 16px 42px rgba(15, 23, 42, 0.08);
