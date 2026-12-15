@@ -6308,6 +6308,7 @@ body {
 
 .post-reading-page .post-detail-header h1 {
   max-width: 18ch;
+  margin-inline: auto;
   font-size: clamp(2.7rem, 5.4vw, 4.8rem);
   font-weight: 850;
   letter-spacing: -0.035em;
