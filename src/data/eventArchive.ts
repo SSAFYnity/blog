@@ -1,3 +1,5 @@
+import { getOfficialUrl } from './site'
+
 // 공식홈페이지 행사 데이터를 기준으로 수동 동기화하는 참조 테이블입니다.
 // 후기 글의 eventSlug 검증과 메인 사이트 상세 링크 연결에 사용합니다.
 // slug/title/kind 변경 시 공식홈페이지 수정 후 이 파일도 함께 반영합니다.
@@ -64,19 +66,6 @@ export const eventArchiveMap = Object.fromEntries(
   eventArchive.map((event) => [event.slug, event])
 ) as Record<EventArchiveSlug, EventArchiveItem>
 
-function getOfficialSiteBaseUrl() {
-  if (import.meta.env.DEV) {
-    const hostname =
-      typeof window !== 'undefined' && window.location.hostname
-        ? window.location.hostname
-        : '127.0.0.1'
-
-    return `http://${hostname}:4321`
-  }
-
-  return 'https://ssafynity.github.io'
-}
-
 export function getEventArchiveUrl(slug: EventArchiveSlug) {
-  return `${getOfficialSiteBaseUrl()}/events/archive/${slug}`
+  return getOfficialUrl(`/events/archive/${slug}`)
 }

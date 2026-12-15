@@ -1,3 +1,5 @@
+import { getOfficialUrl } from './site'
+
 export const clubArchive = [
   {
     slug: 'doljabi-climbing',
@@ -15,23 +17,10 @@ export const clubArchiveMap = Object.fromEntries(
   clubArchive.map((club) => [club.slug, club])
 ) as Record<(typeof clubArchive)[number]['slug'], (typeof clubArchive)[number]>
 
-function getOfficialSiteBaseUrl() {
-  if (import.meta.env.DEV) {
-    const hostname =
-      typeof window !== 'undefined' && window.location.hostname
-        ? window.location.hostname
-        : '127.0.0.1'
-
-    return `http://${hostname}:4321`
-  }
-
-  return 'https://ssafynity.github.io'
-}
-
 export function getClubArchiveUrl(slug: (typeof clubArchive)[number]['slug']) {
   return `/blog/club/${slug}/`
 }
 
 export function getClubOfficialUrl(slug: (typeof clubArchive)[number]['slug']) {
-  return `${getOfficialSiteBaseUrl()}/clubs/${slug}/`
+  return getOfficialUrl(`/clubs/${slug}/`)
 }
